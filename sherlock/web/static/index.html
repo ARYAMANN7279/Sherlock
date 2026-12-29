@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sherlock: Bitcoin chain analysis</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Sherlock</h1>
+    <span class="sub">What a block tells about who paid whom</span>
+  </div>
+  <div class="pickers">
+    <label>Report <select id="report"></select></label>
+    <label>Block <select id="block"></select></label>
+  </div>
+</header>
+
+<main>
+  <section id="overview">
+    <div class="cards" id="cards"></div>
+    <div class="grid3">
+      <div class="panel"><h2>Output script types</h2><div id="types" class="bars"></div></div>
+      <div class="panel"><h2>Fee rate (sat/vB)</h2><div id="fees" class="bars"></div></div>
+      <div class="panel"><h2>Heuristic hits (txs)</h2><div id="hits" class="bars"></div></div>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h2>Transactions</h2>
+      <div class="toolbar">
+        <input id="q" type="search" placeholder="Search txid prefix, exact address, or finding (e.g. coinjoin)">
+        <select id="label"><option value="">All findings</option></select>
+      </div>
+      <table id="txtable">
+        <thead><tr><th>#</th><th>txid</th><th>in/out</th><th>sat/vB</th><th>findings</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="pager"><button id="prev">Previous</button><span id="pageinfo"></span><button id="next">Next</button></div>
+    </div>
+    <div class="panel" id="detail">
+      <h2>Transaction details</h2>
+      <p class="muted">Pick a transaction on the left to see every finding and why it was made.</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Address clusters (common-input ownership)</h2>
+    <p class="muted" id="clusterinfo"></p>
+    <div class="grid2 tight">
+      <div><table id="clusters"><thead><tr><th>#</th><th>addresses</th><th>txs</th><th>example</th></tr></thead><tbody></tbody></table></div>
+      <div><svg id="graph" viewBox="0 0 520 420" role="img" aria-label="cluster graph"></svg><div id="graphinfo" class="muted"></div></div>
+    </div>
+  </section>
+</main>
+
+<footer>Educational tool. Heuristics are guesses with a confidence, not facts. Data: mempool.space (read-only, cached).</footer>
+<script src="/app.js"></script>
+</body>
+</html>
