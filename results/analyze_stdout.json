@@ -1,0 +1,230 @@
+{
+ "totals": {
+  "blocks": 4,
+  "transactions": 13210,
+  "inputs": 24232,
+  "outputs": 35976,
+  "findings": 32427,
+  "clusters": 987,
+  "clustered_addresses": 7911,
+  "largest_cluster": 819,
+  "cluster_ms": 21.5,
+  "total_ms": 4001.2,
+  "heuristics": [
+   {
+    "id": "coinjoin",
+    "name": "CoinJoin detection"
+   },
+   {
+    "id": "cioh",
+    "name": "Common-input-ownership"
+   },
+   {
+    "id": "consolidation",
+    "name": "Consolidation and batch payments"
+   },
+   {
+    "id": "self_transfer",
+    "name": "Self-transfer"
+   },
+   {
+    "id": "change",
+    "name": "Change detection"
+   },
+   {
+    "id": "address_reuse",
+    "name": "Address reuse"
+   },
+   {
+    "id": "peeling",
+    "name": "Peeling chains"
+   },
+   {
+    "id": "opreturn",
+    "name": "OP_RETURN and inscriptions"
+   },
+   {
+    "id": "feerate",
+    "name": "Fee rate and RBF"
+   }
+  ]
+ },
+ "blocks": [
+  {
+   "source": "height 170",
+   "height": 170,
+   "hash": "00000000d1145790a8694403d4063f323d499e655c83426834d4ce2f8dd4a2ee",
+   "tx_count": 2,
+   "merkle_root_ok": true,
+   "witness_commitment_ok": null,
+   "total_fees": 0,
+   "coinbase_matches_fees": true,
+   "fee_rate": {
+    "count": 1,
+    "min": 0.0,
+    "p10": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p90": 0.0,
+    "p99": 0.0,
+    "max": 0.0,
+    "mean": 0.0,
+    "vsize_weighted_median": 0.0
+   },
+   "heuristic_tx_hits": {
+    "address_reuse": 1,
+    "change": 1
+   },
+   "coinjoin_patterns": {},
+   "bip352": {
+    "eligible_txs": 0
+   },
+   "timing_ms": {
+    "parse": 0.1,
+    "heuristics": 0.1,
+    "bip352_tweaks": 0.0
+   }
+  },
+  {
+   "source": "height 774518",
+   "height": 774518,
+   "hash": "00000000000000000001690e60716ded387f01f26707c1dcb56c0d5411b31362",
+   "tx_count": 2383,
+   "merkle_root_ok": true,
+   "witness_commitment_ok": true,
+   "total_fees": 23120014,
+   "coinbase_matches_fees": true,
+   "fee_rate": {
+    "count": 2382,
+    "min": 1.0,
+    "p10": 13.175,
+    "p25": 15.993,
+    "p50": 17.503,
+    "p75": 23.183,
+    "p90": 33.862,
+    "p99": 170.0,
+    "max": 560.491,
+    "mean": 25.196,
+    "vsize_weighted_median": 16.0
+   },
+   "heuristic_tx_hits": {
+    "change": 1419,
+    "peeling": 847,
+    "feerate": 824,
+    "address_reuse": 684,
+    "cioh": 433,
+    "consolidation": 225,
+    "self_transfer": 223,
+    "opreturn": 22,
+    "coinjoin": 7
+   },
+   "coinjoin_patterns": {
+    "whirlpool": 4,
+    "equal_output": 3
+   },
+   "bip352": {
+    "eligible_txs": 18
+   },
+   "timing_ms": {
+    "parse": 35.4,
+    "heuristics": 498.1,
+    "bip352_tweaks": 37.1
+   }
+  },
+  {
+   "source": "height 891378",
+   "height": 891378,
+   "hash": "00000000000000000000226d1225c589bec2e6ca1cf052dab8edc21c3ef7e7ac",
+   "tx_count": 3986,
+   "merkle_root_ok": true,
+   "witness_commitment_ok": true,
+   "total_fees": 12846021,
+   "coinbase_matches_fees": true,
+   "fee_rate": {
+    "count": 3985,
+    "min": 1.0,
+    "p10": 4.217,
+    "p25": 4.986,
+    "p50": 5.292,
+    "p75": 7.199,
+    "p90": 14.314,
+    "p99": 100.0,
+    "max": 294.196,
+    "mean": 12.537,
+    "vsize_weighted_median": 5.135
+   },
+   "heuristic_tx_hits": {
+    "change": 2040,
+    "address_reuse": 1737,
+    "feerate": 1723,
+    "peeling": 1154,
+    "self_transfer": 660,
+    "cioh": 503,
+    "consolidation": 349,
+    "opreturn": 83,
+    "coinjoin": 4
+   },
+   "coinjoin_patterns": {
+    "joinmarket": 2,
+    "wasabi2": 2
+   },
+   "bip352": {
+    "eligible_txs": 281
+   },
+   "timing_ms": {
+    "parse": 50.1,
+    "heuristics": 1085.9,
+    "bip352_tweaks": 632.9
+   }
+  },
+  {
+   "source": "height 981000",
+   "height": 981000,
+   "hash": "00000000000000000000da6603cdb93f3df64a6f64b6ad46f33cbe93bc743d10",
+   "tx_count": 6839,
+   "merkle_root_ok": true,
+   "witness_commitment_ok": true,
+   "total_fees": 955706,
+   "coinbase_matches_fees": true,
+   "fee_rate": {
+    "count": 6838,
+    "min": 0.012,
+    "p10": 0.013,
+    "p25": 0.013,
+    "p50": 0.013,
+    "p75": 0.176,
+    "p90": 1.452,
+    "p99": 5.0,
+    "max": 250.0,
+    "mean": 0.539,
+    "vsize_weighted_median": 0.201
+   },
+   "heuristic_tx_hits": {
+    "feerate": 6292,
+    "opreturn": 5976,
+    "address_reuse": 1805,
+    "self_transfer": 1513,
+    "change": 409,
+    "peeling": 222,
+    "cioh": 146,
+    "consolidation": 93,
+    "coinjoin": 3
+   },
+   "coinjoin_patterns": {
+    "wasabi2": 2,
+    "joinmarket": 1
+   },
+   "bip352": {
+    "eligible_txs": 141
+   },
+   "timing_ms": {
+    "parse": 59.3,
+    "heuristics": 797.3,
+    "bip352_tweaks": 573.4
+   }
+  }
+ ],
+ "wall_ms": 4772.4,
+ "json": "out/all.json"
+}
